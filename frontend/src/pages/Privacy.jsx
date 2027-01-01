@@ -25,15 +25,15 @@ export default function Privacy() {
         <h1 className="serif mt-3 text-3xl tracking-tight text-foreground sm:text-4xl">
           Informativa sulla Privacy
         </h1>
-        <p className="mt-3 text-xs text-muted-foreground">Ultimo aggiornamento: agosto 2026</p>
+        <p className="mt-3 text-xs text-muted-foreground">Ultimo aggiornamento: gennaio 2027</p>
 
         <Section title="1. Titolare del trattamento">
           <p>
             Il Titolare del trattamento è <strong className="text-foreground">CC Elevate Sagl</strong>, Piazza
             Cioccaro 4, 6900 Lugano (Svizzera), n. registro d'impresa CHE-138.758.005. Email di contatto per la
             privacy:{" "}
-            <a href="mailto:admin@cc-elevate.com" className="text-[hsl(var(--accent))] underline underline-offset-2">
-              admin@cc-elevate.com
+            <a href="mailto:privacy@cc-elevate.com" className="text-[hsl(var(--accent))] underline underline-offset-2">
+              privacy@cc-elevate.com
             </a>
             .
           </p>
@@ -94,8 +94,8 @@ export default function Privacy() {
           <p>
             Hai diritto di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione. Per
             esercitarli scrivi a{" "}
-            <a href="mailto:admin@cc-elevate.com" className="text-[hsl(var(--accent))] underline underline-offset-2">
-              admin@cc-elevate.com
+            <a href="mailto:privacy@cc-elevate.com" className="text-[hsl(var(--accent))] underline underline-offset-2">
+              privacy@cc-elevate.com
             </a>
             .
           </p>
